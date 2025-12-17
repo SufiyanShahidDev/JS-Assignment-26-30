@@ -30,3 +30,22 @@ alert(
   "\nFloor value: " + Math.floor(num) +
   "\nCeil value: " + Math.ceil(num)
 );
+
+// Answer3
+
+var num = +prompt("Enter any number:");
+
+var absoluteValue = Math.abs(num);
+
+console.log("Number: " + num);
+console.log("Absolute value: " + absoluteValue);
+
+alert("Absolute value of " + num + " is " + absoluteValue);
+
+// Answer4
+
+var diceValue = Math.floor(Math.random() * 6) + 1;
+
+console.log("Dice value: " + diceValue);
+
+alert("Dice value: " + diceValue);
