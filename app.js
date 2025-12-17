@@ -9,10 +9,10 @@ console.log("Floor value: " + Math.floor(num));
 console.log("Ceil value: " + Math.ceil(num));
 
 alert(
-  "Number: " + num +
-  "\nRound off value: " + Math.round(num) +
-  "\nFloor value: " + Math.floor(num) +
-  "\nCeil value: " + Math.ceil(num)
+    "Number: " + num +
+    "\nRound off value: " + Math.round(num) +
+    "\nFloor value: " + Math.floor(num) +
+    "\nCeil value: " + Math.ceil(num)
 );
 
 // Answer2
@@ -25,10 +25,10 @@ console.log("Floor value: " + Math.floor(num));
 console.log("Ceil value: " + Math.ceil(num));
 
 alert(
-  "Number: " + num +
-  "\nRound off value: " + Math.round(num) +
-  "\nFloor value: " + Math.floor(num) +
-  "\nCeil value: " + Math.ceil(num)
+    "Number: " + num +
+    "\nRound off value: " + Math.round(num) +
+    "\nFloor value: " + Math.floor(num) +
+    "\nCeil value: " + Math.ceil(num)
 );
 
 // Answer3
@@ -69,3 +69,29 @@ var randomNum = Math.floor(Math.random() * 100) + 1;
 
 alert("Random Number Between 1 and 100: " + randomNum);
 console.log("Random Number Between 1 and 100: " + randomNum);
+
+// Answer7
+
+var input = prompt("Enter your weight:");
+
+var weight = parseFloat(input);
+
+console.log("User Input: " + input);
+console.log("Parsed Weight: " + weight + " kg");
+
+alert("Your weight is: " + weight + " kg");
+
+// Answer8
+
+var secret = Math.floor(Math.random() * 10) + 1;
+
+var guess = +prompt("Guess the number between 1 and 10");
+
+if (guess === secret) {
+    alert("Congratulations! You guessed the secret number!");
+} else {
+    alert("Sorry, wrong guess. The secret number was: " + secret);
+}
+
+console.log("Secret Number:", secret);
+console.log("User Guess:", guess);
