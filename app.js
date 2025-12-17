@@ -49,3 +49,23 @@ var diceValue = Math.floor(Math.random() * 6) + 1;
 console.log("Dice value: " + diceValue);
 
 alert("Dice value: " + diceValue);
+
+// Answer5
+
+var randomNum = Math.random();
+
+var coin;
+if (randomNum < 0.5) {
+    coin = "Heads";
+} else {
+    coin = "Tails";
+}
+
+alert("Random Coin Value: " + coin);
+
+// Answer6
+
+var randomNum = Math.floor(Math.random() * 100) + 1;
+
+alert("Random Number Between 1 and 100: " + randomNum);
+console.log("Random Number Between 1 and 100: " + randomNum);
